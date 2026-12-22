@@ -1,0 +1,9 @@
+{
+  "android": {
+    "versao": "1.0",
+    "versionCode": 1,
+    "apk": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/android/evg-tube-1.0.apk",
+    "novidades": "Primeira versão: baixar MP3 e MP4 do YouTube e do Instagram, biblioteca com pastas, player, conversor de vídeo em MP3 e editor de áudio.",
+    "publicadoEm": "2026-12-22T01:08:34Z"
+  }
+}
