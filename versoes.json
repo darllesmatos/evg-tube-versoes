@@ -5,5 +5,12 @@
     "apk": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/android/evg-tube-1.0.apk",
     "novidades": "Primeira versão: baixar MP3 e MP4 do YouTube e do Instagram, biblioteca com pastas, player, conversor de vídeo em MP3 e editor de áudio.",
     "publicadoEm": "2026-12-22T01:08:34Z"
+  },
+  "windows": {
+    "versao": "1.0.0",
+    "instalador": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/windows/EVG-tube-Setup-1.0.0.exe",
+    "tamanho": 75404318,
+    "novidades": "Primeira versão para computador: baixar MP3/MP4 do YouTube e do Instagram, biblioteca com pastas, player, converter em MP3, mudar formato do vídeo (9:16 para 16:9, 1:1 ou 9:16, em HD, Full HD ou 4K), transcrever a fala em PDF de 15 em 15 segundos e editor de áudio.",
+    "publicadoEm": "2026-12-22T04:16:54Z"
   }
 }
