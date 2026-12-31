@@ -7,10 +7,10 @@
     "publicadoEm": "2026-12-31T03:18:05Z"
   },
   "windows": {
-    "versao": "1.0.0",
-    "instalador": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/windows/EVG-tube-Setup-1.0.0.exe",
-    "tamanho": 75404318,
-    "novidades": "Primeira versão para computador: baixar MP3/MP4 do YouTube e do Instagram, biblioteca com pastas, player, converter em MP3, mudar formato do vídeo (9:16 para 16:9, 1:1 ou 9:16, em HD, Full HD ou 4K), transcrever a fala em PDF de 15 em 15 segundos e editor de áudio.",
-    "publicadoEm": "2026-12-22T04:16:54Z"
+    "versao": "1.1.0",
+    "instalador": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/windows/EVG-tube-Setup-1.1.0.exe",
+    "tamanho": 75420348,
+    "novidades": "Editor de vídeo: dividir, excluir pedaços, separar o áudio, juntar vídeos, pôr música, mudar o formato e exportar em MP4 ou MP3.",
+    "publicadoEm": "2026-12-31T03:44:08Z"
   }
 }
