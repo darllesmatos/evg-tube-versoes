@@ -1,10 +1,10 @@
 {
   "android": {
-    "versao": "1.3",
-    "versionCode": 4,
-    "apk": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/android/evg-tube-1.3.apk",
-    "novidades": "Versículo por foto nas Anotações: tire uma foto ou escolha da galeria, recorte como quiser e o texto é escrito sozinho, sem internet.",
-    "publicadoEm": "2027-01-01T16:50:44Z"
+    "versao": "1.4",
+    "versionCode": 5,
+    "apk": "https://raw.githubusercontent.com/darllesmatos/evg-tube-versoes/android/evg-tube-1.4.apk",
+    "novidades": "Foto do versículo lida com muito menos erros e cada versículo no seu parágrafo; apresentação com versículos inteiros e números só na referência; PDF com a anotação em folha separada quando não couber tudo.",
+    "publicadoEm": "2027-01-01T21:09:40Z"
   },
   "windows": {
     "versao": "1.1.0",
